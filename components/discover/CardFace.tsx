@@ -1,4 +1,5 @@
-import { View, Text, Image, ScrollView } from "react-native";
+import { View, Text, ScrollView } from "react-native";
+import { Image } from "expo-image";
 import type { DiscoverPeer } from "./types";
 
 interface Props {
@@ -18,7 +19,7 @@ export function CardFace({ peer, myInterests, matchPct }: Props) {
         <Image
           source={{ uri: imageUri }}
           style={{ width: "100%", height: "55%" }}
-          resizeMode="cover"
+          contentFit="cover"
         />
       ) : (
         <View className="bg-zinc-800 items-center justify-center" style={{ height: "55%" }}>

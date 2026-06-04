@@ -125,7 +125,7 @@ export default function OnboardingLiveness() {
         </Text>
         <Text className="text-white text-2xl font-bold mb-1">Liveness check</Text>
         <Text className="text-zinc-400 text-sm">
-          Record a 10-second clip so our team can verify it's really you.
+          {"Record a 10-second clip so our team can verify it's really you."}
         </Text>
       </View>
 

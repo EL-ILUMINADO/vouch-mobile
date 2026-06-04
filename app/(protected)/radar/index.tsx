@@ -107,7 +107,7 @@ export default function RadarScreen() {
         <Text className="text-4xl mb-4">🔋</Text>
         <Text className="text-white text-xl font-bold mb-2">Radar cooling down</Text>
         <Text className="text-zinc-400 text-sm text-center">
-          You've used all 10 pings this week. Head to Discover to keep connecting.
+          {"You've used all 10 pings this week. Head to Discover to keep connecting."}
         </Text>
         <TouchableOpacity
           onPress={() => router.push("/(protected)/discover")}

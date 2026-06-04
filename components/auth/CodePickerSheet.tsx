@@ -73,7 +73,7 @@ export function CodePickerSheet({ visible, codes, loading, onClose, onPick }: Pr
                 No codes available right now.
               </Text>
               <Text className="text-zinc-600 text-xs text-center">
-                Ask a friend who's already on Vouch to share theirs.
+                {"Ask a friend who's already on Vouch to share theirs."}
               </Text>
             </View>
           ) : (

@@ -290,7 +290,7 @@ export default function OnboardingStory() {
           <View>
             <Text className="text-white text-sm font-semibold">Hide academic level</Text>
             <Text className="text-zinc-500 text-xs mt-0.5">
-              Your year won't appear on your profile
+              {"Your year won't appear on your profile"}
             </Text>
           </View>
           <View
