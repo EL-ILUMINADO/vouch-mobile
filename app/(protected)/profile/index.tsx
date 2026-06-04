@@ -2,15 +2,15 @@ import { useEffect, useState } from "react";
 import {
   View,
   Text,
-  Image,
   TouchableOpacity,
   ScrollView,
   Alert,
   ActivityIndicator,
 } from "react-native";
+import { Image } from "expo-image";
 import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { LogOut, Ticket } from "lucide-react-native";
+import { LogOut, Ticket, Pencil } from "lucide-react-native";
 import { storage } from "@/lib/storage";
 import { api } from "@/lib/api";
 import { SUPPORTED_UNIVERSITIES } from "@/lib/constants";
@@ -150,7 +150,7 @@ export default function ProfileScreen() {
                 borderWidth: 3,
                 borderColor: "#09090b",
               }}
-              resizeMode="cover"
+              contentFit="cover"
             />
           ) : (
             <View
@@ -292,7 +292,7 @@ export default function ProfileScreen() {
                     key={i}
                     source={{ uri }}
                     style={{ width: 90, height: 120, borderRadius: 12 }}
-                    resizeMode="cover"
+                    contentFit="cover"
                   />
                 ))}
               </View>
@@ -306,6 +306,20 @@ export default function ProfileScreen() {
 
       {/* Actions */}
       <View className="px-6 gap-3">
+        <TouchableOpacity
+          onPress={() => router.push("/(protected)/profile/edit")}
+          className="flex-row items-center gap-3 bg-zinc-900 border border-zinc-800 rounded-2xl px-4 py-4"
+        >
+          <Pencil size={18} color="#f43f5e" />
+          <View className="flex-1">
+            <Text className="text-white text-sm font-semibold">Edit Profile</Text>
+            <Text className="text-zinc-500 text-xs mt-0.5">
+              Update bio, interests and preferences
+            </Text>
+          </View>
+          <Text className="text-zinc-600 text-base">›</Text>
+        </TouchableOpacity>
+
         <TouchableOpacity
           onPress={() => router.push("/(protected)/profile/codes")}
           className="flex-row items-center gap-3 bg-zinc-900 border border-zinc-800 rounded-2xl px-4 py-4"

@@ -111,7 +111,7 @@ export default function NotificationsScreen() {
         <View className="flex-1 items-center justify-center gap-3 px-8">
           <Text className="text-3xl">🔔</Text>
           <Text className="text-zinc-400 text-sm text-center">
-            No notifications yet. When people ping, match, or react — it'll show here.
+            {"No notifications yet. When people ping, match, or react — it'll show here."}
           </Text>
         </View>
       ) : (

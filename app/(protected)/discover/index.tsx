@@ -118,7 +118,7 @@ export default function DiscoverScreen() {
         {!current ? (
           <Animated.View entering={FadeIn} className="items-center px-8">
             <Text className="text-5xl mb-4">✨</Text>
-            <Text className="text-white text-lg font-bold mb-2">You've seen everyone</Text>
+            <Text className="text-white text-lg font-bold mb-2">{"You've seen everyone"}</Text>
             <Text className="text-zinc-500 text-sm text-center">
               Adjust your filters or check back later for new people.
             </Text>

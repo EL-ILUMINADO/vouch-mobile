@@ -298,7 +298,7 @@ export default function OnboardingCaptcha() {
               <Text className="text-3xl">✓</Text>
             </View>
             <View className="items-center gap-2">
-              <Text className="text-white text-xl font-black">You're one of us</Text>
+              <Text className="text-white text-xl font-black">{"You're one of us"}</Text>
               <Text className="text-zinc-400 text-sm text-center max-w-xs">
                 3/3 — campus knowledge confirmed.
               </Text>
@@ -331,7 +331,7 @@ export default function OnboardingCaptcha() {
             <View className="items-center gap-2">
               <Text className="text-white text-xl font-black">Locked out</Text>
               <Text className="text-zinc-400 text-sm text-center max-w-xs">
-                You've used both trials. Come back in 24 hours to try again.
+                {"You've used both trials. Come back in 24 hours to try again."}
               </Text>
             </View>
           </View>

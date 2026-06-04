@@ -1,4 +1,5 @@
-import { View, Text, Image, TouchableOpacity, Modal } from "react-native";
+import { View, Text, TouchableOpacity, Modal } from "react-native";
+import { Image } from "expo-image";
 import Animated, { FadeIn } from "react-native-reanimated";
 import type { DiscoverPeer } from "./types";
 
@@ -15,12 +16,13 @@ export function MatchOverlay({ peer, onChat, onDismiss }: Props) {
     <Modal transparent animationType="fade">
       <View className="flex-1 bg-black/90 items-center justify-center px-8">
         <Animated.View entering={FadeIn.springify()} className="items-center">
-          <Text className="text-rose-500 text-5xl font-black mb-2">IT'S A MATCH</Text>
+          <Text className="text-rose-500 text-5xl font-black mb-2">{"IT'S A MATCH"}</Text>
 
           {peer.profileImage ? (
             <Image
               source={{ uri: peer.profileImage }}
               style={{ width: 100, height: 100, borderRadius: 50, marginBottom: 16 }}
+              contentFit="cover"
             />
           ) : null}
 
